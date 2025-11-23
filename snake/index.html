@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogo da Cobrinha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrapper">
+    <header class="hud">
+      <h1>Jogo da Cobrinha</h1>
+      <div class="scoreboard">
+        <span>Pontuação: <strong id="score">0</strong></span>
+        <span>Recorde: <strong id="high-score">0</strong></span>
+        <span class="status">Status: <strong id="status">Jogando</strong></span>
+      </div>
+      <p class="hint">Use as setas, W/A/S/D ou Barra de espaço/P para pausar.</p>
+    </header>
+
+    <section class="board">
+      <canvas id="game" width="480" height="480" aria-label="Tabuleiro do jogo"></canvas>
+      <div class="overlay hidden" id="game-over">
+        <div class="dialog">
+          <h2>Fim de jogo</h2>
+          <p id="final-score"></p>
+          <button id="restart">Jogar novamente</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
